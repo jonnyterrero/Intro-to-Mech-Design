@@ -1,5 +1,7 @@
 # Lab 3 (`mech_design_lab_3`) — 28BYJ-48 Stepper Motor Control & `for`-Loop Refactoring
 
+![Core Labs 1 to 3 Progression and Signals](../../visuals/labs-core-kyleauto/core_labs_1_to_3_progression_and_signals.png)
+
 ## 1. Overview & Sketch Comparison
 
 The `mech_design_lab_3/` directory contains two implementations of a bidirectional multi-revolution controller for the **28BYJ-48 5V unipolar stepper motor** driven via a **ULN2003 Darlington transistor array** on pins `D9, D10, D11, D12`:

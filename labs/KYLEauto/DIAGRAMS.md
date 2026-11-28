@@ -1,5 +1,7 @@
 # `KYLEauto` (`labs/KYLEauto` & `labs/KYLEauto_root`) — 4-DOF Autonomous Robotic Arm Architecture & Timeline
 
+![KYLEauto Architecture and Timeline](../../visuals/labs-core-kyleauto/kyleauto_architecture_and_timeline.png)
+
 ## 1. System Overview & Variant Comparison
 
 `KYLEauto.ino` implements an autonomous **seek-and-retrieve state machine** for a **4-DOF servo robotic arm** (Waist, Shoulder, Wrist, Claw) equipped with an **HC-SR04 ultrasonic rangefinder**:

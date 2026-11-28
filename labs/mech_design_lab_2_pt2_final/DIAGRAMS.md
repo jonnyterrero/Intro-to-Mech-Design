@@ -1,5 +1,7 @@
 # Lab 2 (`mech_design_lab_2_pt2_final`) — Multi-Part Progression, Ultrasonic Servo Logic & Bug Fixes
 
+![Core Labs 1 to 3 Progression and Signals](../../visuals/labs-core-kyleauto/core_labs_1_to_3_progression_and_signals.png)
+
 ## 1. Overview & Sketch Inventory
 
 The `mech_design_lab_2_pt2_final/` directory contains **6 sketches** spanning two subsystems:

@@ -1,5 +1,7 @@
 # Lab 1 (`mech_lab_final`) — Architecture, Signal Timelines & Variant Evolution
 
+![Core Labs 1 to 3 Progression and Signals](../../visuals/labs-core-kyleauto/core_labs_1_to_3_progression_and_signals.png)
+
 ## 1. Overview & Sketch Inventory
 
 The `mech_lab_final/` directory captures two foundational mechatronics control tracks from Lab 1:

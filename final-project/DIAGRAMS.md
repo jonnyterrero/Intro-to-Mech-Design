@@ -2,6 +2,12 @@
 
 This document provides the complete architectural diagrams, hardware pinout mappings, finite state machines (FSMs), sequence flows, and version evolution tables across all sketches in the **Final Project** scope (`Intro-to-Mech-Design-1` and `Intro-to-Mech-Design`).
 
+![Final Project FSM Architecture](../visuals/final-project/final_project_fsm_architecture.png)
+
+![Final Project Servo Trajectories](../visuals/final-project/final_project_servo_trajectories.png)
+
+![Final Project Color Sensor Pipeline](../visuals/final-project/final_project_color_sensor_pipeline.png)
+
 ---
 
 ## 1. Finite State Machine (FSM) Architectures (`stateDiagram-v2`)
